@@ -47,7 +47,7 @@ sample_submission.csv - arquivo de submissão de exemplo no formato correto.<br/
 
 #### Campos de Dados
 
-- id - ID que representa uma transação do conjunto de teste;<br/>
+- id - ID que representa um funcionário do conjunto de teste;<br/>
 - age - Idade do funcionário; <br/>
 - job_level - Nível hierárquico; <br/>
 - monthly_income - Renda mensal;<br/>
