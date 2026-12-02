@@ -67,7 +67,7 @@ sample_submission.csv - arquivo de submissão de exemplo no formato correto.<br/
 - work_life_balance_score - Equilíbrio entre vida pessoal e profissional;<br/>
 - performance_rating - Avaliação de desempenho;<br/>
 - last_review_score - Nota da última avaliação;<br/>
-- perceived_ai_job_risk - Percepção de risco da IA sobre o emprego<br/>
+- perceived_ai_job_risk - Percepção de risco da IA sobre o emprego;<br/>
 - gender - Gênero;<br/>
 - marital_status - Estado civil;<br/>
 - education_level - Nível de escolaridade;<br/>
