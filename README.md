@@ -1,10 +1,10 @@
-# Previsão de fraude em compras com cartão de crédito
+# Previsão da rotatividade de funcionários
 
 ![attrition](/img/employee.jpg "Employee Attrition")
 
 Este projeto contempla o ciclo completo de um modelo de Machine Learning, baseado no método CRISP desde o entendimento do problema, limpeza de dados, exploração de dados (EDA), modelagem dos dados, treinamento e avaliação do modelo até a disponibilização de uma base de dados com base de prováveis respostas atrito entre os trabalhadores.
 
-O modelo foi treinado utilizando o dataset train.csv, com o objetivo de prever se um passageiro estará satisfeito com serviços de uma companhia aérea.
+O modelo foi treinado utilizando o dataset train.csv, com o objetivo de prever a rotatividade de um funcionário.
 
 O projeto aborda etapas importantes do ciclo CRISP-SP de um modelo de Machine Learning:
 
@@ -35,12 +35,12 @@ A avaliação da análise será com base na área sob a curva ROC (Receiver Oper
 
 ### Problema de Negócio
 
-O resultado deve fazer a previsão da probabilidade para a variável de fraude com cartão de crédito.
+O resultado deve fazer a previsão da probabilidade para a variável de rotatividade de funcionário.
 
 #### Base de Dados
 
-train.csv - conjunto de treinamento, com dados "is_fraud" como alvo.<br/>
-test.csv - conjunto de teste, utilizado para prever probabilidade "is_fraud".<br/>
+train.csv - conjunto de treinamento, com dados "attrition" como alvo.<br/>
+test.csv - conjunto de teste, utilizado para prever probabilidade "attrition".<br/>
 sample_submission.csv - arquivo de submissão de exemplo no formato correto.<br/>
 
 [Kaggle - Predicting Employee Attrition](https://www.kaggle.com/competitions/playground-series-s6e12)
