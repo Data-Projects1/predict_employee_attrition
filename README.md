@@ -47,4 +47,32 @@ sample_submission.csv - arquivo de submissão de exemplo no formato correto.<br/
 
 #### Campos de Dados
 
-- id - ID que representa uma transação do conjunto de teste.<br/>
+- id - ID que representa uma transação do conjunto de teste;<br/>
+- age - Idade do funcionário; <br/>
+- job_level - Nível hierárquico; <br/>
+- monthly_income - Renda mensal;<br/>
+- stock_option_level - Nível de opção de ações;<br/>
+- salary_hike_pct - Percentual de aumento salarial;<br/>
+- years_at_company - Anos na empresa;<br/>
+- total_working_years - Total de anos trabalhados;<br/>
+- years_since_promotion - Anos desde a última promoção;<br/>
+- num_prior_companies - Número de empresas anteriores;<br/>
+- commute_minutes - Tempo de deslocamento em minutos;<br/>
+- overtime_hours_per_week - Horas extras por semana;<br/>
+- business_travel_days_per_year - Dias de viagem a trabalho por ano;<br/>
+- training_hours - Horas de treinamento;<br/>
+- manager_support_score - Pontuação de apoio do gestor;<br/>
+- burnout_score - Índice de esgotamento profissional;<br/>
+- engagement_score - Índice de engajamento;<br/>
+- work_life_balance_score - Equilíbrio entre vida pessoal e profissional;<br/>
+- performance_rating - Avaliação de desempenho;<br/>
+- last_review_score - Nota da última avaliação;<br/>
+- perceived_ai_job_risk - Percepção de risco da IA sobre o emprego<br/>
+- gender - Gênero;<br/>
+- marital_status - Estado civil;<br/>
+- education_level - Nível de escolaridade;<br/>
+- department - Departamento;<br/>
+- job_role - Cargo;<br/>
+- work_mode - Modalidade de trabalho;<br/>
+- uses_ai_tools_at_work - Uso de Inteligência Artificial no trabalho;<br/>
+- attrition - Rotatividade do funcionário. <br/>
