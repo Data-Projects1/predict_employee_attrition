@@ -1,4 +1,4 @@
-# Funções
+# Bibliteclas
 
 # Função métricas de avaliação de modelos
 def ml_metrics(model_name, y_true, y_prob, threshold =0.5):

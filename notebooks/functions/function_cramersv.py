@@ -1,4 +1,4 @@
-# Funções
+# Bibliotecas
 from pandas                     import crosstab
 from numpy                      import sqrt
 from scipy.stats                import chi2_contingency
