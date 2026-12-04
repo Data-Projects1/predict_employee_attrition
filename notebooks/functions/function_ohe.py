@@ -1,7 +1,6 @@
 # Bibliotecas
 import pandas as pd
 
-
 # One Hot Encoding
 def aplicar_ohe(df):
     codificado = pd.DataFrame(ohe.transform(df[one_hot_cols]),
