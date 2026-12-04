@@ -1,6 +1,7 @@
 # Bibliotecas
 from pandas                     import crosstab
 from numpy                      import sqrt
+from sklearn.metrics            import roc_auc_score, roc_curve, accuracy_score, f1_score, precision_score, recall_score, roc_auc_score
 from scipy.stats                import chi2_contingency
 
 # Cramér's V

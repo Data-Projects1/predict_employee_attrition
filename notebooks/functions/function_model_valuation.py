@@ -1,5 +1,6 @@
 # Bibliotecas
 import pandas as pd
+from sklearn.metrics            import roc_auc_score, accuracy_score, f1_score, precision_score, recall_score, roc_auc_score
 
 # Função métricas de avaliação de modelos
 def ml_metrics(model_name, y_true, y_prob, threshold =0.5):
